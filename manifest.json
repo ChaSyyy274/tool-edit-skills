@@ -1,18 +1,18 @@
 {
  "format": 1,
  "latest": {
-  "version": "2026.12.14.1",
+  "version": "2026.12.14.2",
   "min_app": "0.25.0",
-  "file": "skills-2026.12.14.1.zip",
-  "size": 3935,
-  "sha256": "7704c095127e38e1229e81109252c8a19ca56604a6bf517dbe35e0849072fbd6",
-  "notes": "Gói skills tháng 12: 3 hiệu ứng (máy ảnh số Y2K, điện ảnh cam–xanh, zoom nhoè mở cảnh), 2 chuyển động chữ, 4 mẫu chữ, 1 phong cách 'Photo dump'.",
+  "file": "skills-2026.12.14.2.zip",
+  "size": 7937,
+  "sha256": "24a67ec9d9e027699d3981a4f8f480cd4e60db25ae875f7180c1b6dd96767c3c",
+  "notes": "Gói skills tháng 12 (gộp cả gói trước): thêm hiệu ứng Máy ảnh số Y2K, Điện ảnh cam–xanh, Zoom nhoè mở cảnh; chữ Bật lên + nảy, Trôi chéo vào; 4 mẫu chữ (Chrome Y2K, Lời bài hát, Tin nóng, Nhãn pastel); phong cách Photo dump.",
   "counts": {
-   "effect": 3,
-   "motion": 2,
+   "effect": 7,
+   "motion": 4,
    "recipes": 0,
-   "text_templates": 4,
-   "styles": 1,
+   "text_templates": 8,
+   "styles": 2,
    "sfx": 0
   }
  },
