@@ -17,10 +17,10 @@
   }
  },
  "app": {
-  "version": "0.25.0",
-  "file": "app-0.25.0.zip",
-  "size": 1677100,
-  "sha256": "0e0cd8c8b0744a0edc7cc6c92e254d38bdb4bdac5224c0e1f6daf05ba44c1196",
-  "notes": "Bản đầu có tự cập nhật"
+  "version": "0.25.1",
+  "file": "app-0.25.1.zip",
+  "size": 1680754,
+  "sha256": "8d76d043f92c53f23a93dd3e3a2d53a4f387a980ec62d6e94e985098994c9cd5",
+  "notes": "Sửa lỗi: xuất video hỏng khi chữ 'Thu từ to' xuất hiện muộn; 'Nghe thử' âm thanh lỗi với đường dẫn có chữ Đ; chạy kiểm thử trên Windows (font, bảng mã cp1252)."
  }
 }
