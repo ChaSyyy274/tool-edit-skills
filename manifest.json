@@ -1,0 +1,26 @@
+{
+ "format": 1,
+ "latest": {
+  "version": "2026.12.13.1",
+  "min_app": "0.25.0",
+  "file": "skills-2026.12.13.1.zip",
+  "size": 4181,
+  "sha256": "9a216329eef1a35782e87df5f7ed324689257119b9a4b488cbfe3a6f39cec000",
+  "notes": "Gói skills online đầu tiên: 4 hiệu ứng, 2 chuyển động chữ, 4 mẫu chữ, 1 phong cách.",
+  "counts": {
+   "effect": 4,
+   "motion": 2,
+   "recipes": 0,
+   "text_templates": 4,
+   "styles": 1,
+   "sfx": 0
+  }
+ },
+ "app": {
+  "version": "0.25.0",
+  "file": "app-0.25.0.zip",
+  "size": 1677100,
+  "sha256": "0e0cd8c8b0744a0edc7cc6c92e254d38bdb4bdac5224c0e1f6daf05ba44c1196",
+  "notes": "Bản đầu có tự cập nhật"
+ }
+}
