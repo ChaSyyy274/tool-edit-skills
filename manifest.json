@@ -1,26 +1,27 @@
 {
  "format": 1,
  "latest": {
-  "version": "2026.12.14.2",
-  "min_app": "0.25.0",
-  "file": "skills-2026.12.14.2.zip",
-  "size": 7937,
-  "sha256": "24a67ec9d9e027699d3981a4f8f480cd4e60db25ae875f7180c1b6dd96767c3c",
-  "notes": "Gói skills tháng 12 (gộp cả gói trước): thêm hiệu ứng Máy ảnh số Y2K, Điện ảnh cam–xanh, Zoom nhoè mở cảnh; chữ Bật lên + nảy, Trôi chéo vào; 4 mẫu chữ (Chrome Y2K, Lời bài hát, Tin nóng, Nhãn pastel); phong cách Photo dump.",
+  "version": "2026.12.14.3",
+  "min_app": "0.25.2",
+  "file": "skills-2026.12.14.3.zip",
+  "size": 9102,
+  "sha256": "eb2fd4a381fdb35c99bf07d111694b22c776c23feea1284a35ebbab135858307",
+  "notes": "Gói skills tháng 12 (gộp cả gói trước) + hiệu ứng phụ đề mới: Sóng chữ, Bật kẹo dẻo, Nảy kép, Lướt phanh gấp, Gõ phím; lặp Nhún nhẹ, Lắc đồng hồ; 3 mẫu phụ đề (Viền dày TikTok, Hộp đen bo tròn, Vàng nhấn từ khoá). Cần app 0.25.2.",
   "counts": {
    "effect": 7,
    "motion": 4,
    "recipes": 0,
-   "text_templates": 8,
+   "text_templates": 11,
    "styles": 2,
+   "anims": 7,
    "sfx": 0
   }
  },
  "app": {
-  "version": "0.25.1",
-  "file": "app-0.25.1.zip",
-  "size": 1680754,
-  "sha256": "8d76d043f92c53f23a93dd3e3a2d53a4f387a980ec62d6e94e985098994c9cd5",
-  "notes": "Sửa lỗi: xuất video hỏng khi chữ 'Thu từ to' xuất hiện muộn; 'Nghe thử' âm thanh lỗi với đường dẫn có chữ Đ; chạy kiểm thử trên Windows (font, bảng mã cp1252)."
+  "version": "0.25.2",
+  "file": "app-0.25.2.zip",
+  "size": 1687488,
+  "sha256": "3cafff18cfbed9c39e65a266b9f4c24e7c764c65ef784cc681c129ec1f9dd966",
+  "notes": "Phụ đề: thêm 14 kiểu hiện chữ + 3 kiểu lặp, chọn theo ngữ cảnh đa dạng hơn; gói skills có thể thêm hiệu ứng chữ mới. Màu: tự chỉnh màu từng cảnh khi dựng tự động (sáng, tương phản, cân bằng trắng, đồng bộ các cảnh), tắt được ở bước 3."
  }
 }
