@@ -1,14 +1,14 @@
 {
  "format": 1,
  "latest": {
-  "version": "2026.12.13.1",
+  "version": "2026.12.14.1",
   "min_app": "0.25.0",
-  "file": "skills-2026.12.13.1.zip",
-  "size": 4181,
-  "sha256": "9a216329eef1a35782e87df5f7ed324689257119b9a4b488cbfe3a6f39cec000",
-  "notes": "Gói skills online đầu tiên: 4 hiệu ứng, 2 chuyển động chữ, 4 mẫu chữ, 1 phong cách.",
+  "file": "skills-2026.12.14.1.zip",
+  "size": 3935,
+  "sha256": "7704c095127e38e1229e81109252c8a19ca56604a6bf517dbe35e0849072fbd6",
+  "notes": "Gói skills tháng 12: 3 hiệu ứng (máy ảnh số Y2K, điện ảnh cam–xanh, zoom nhoè mở cảnh), 2 chuyển động chữ, 4 mẫu chữ, 1 phong cách 'Photo dump'.",
   "counts": {
-   "effect": 4,
+   "effect": 3,
    "motion": 2,
    "recipes": 0,
    "text_templates": 4,
