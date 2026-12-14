@@ -18,10 +18,10 @@
   }
  },
  "app": {
-  "version": "0.25.2",
-  "file": "app-0.25.2.zip",
-  "size": 1687488,
-  "sha256": "3cafff18cfbed9c39e65a266b9f4c24e7c764c65ef784cc681c129ec1f9dd966",
-  "notes": "Phụ đề: thêm 14 kiểu hiện chữ + 3 kiểu lặp, chọn theo ngữ cảnh đa dạng hơn; gói skills có thể thêm hiệu ứng chữ mới. Màu: tự chỉnh màu từng cảnh khi dựng tự động (sáng, tương phản, cân bằng trắng, đồng bộ các cảnh), tắt được ở bước 3."
+  "version": "0.26.0",
+  "file": "app-0.26.0.zip",
+  "size": 1694631,
+  "sha256": "544f83c2ecf3d3826e29b0705e4c9d7a2e83f93bba71583a25fa850a6a48f746",
+  "notes": "Giọng AI SayDiVoice: chọn mọi giọng Việt trong tài khoản SayDiVoice (hoặc gõ mã giọng), nút Nghe thử, ô dán khoá ở bước 2 Dựng tự động và menu Tệp. Cần khoá API gói Creator; chưa có khoá thì tự đọc bằng giọng Edge miễn phí."
  }
 }
