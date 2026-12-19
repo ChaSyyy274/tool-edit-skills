@@ -1,0 +1,19 @@
+[
+ {"id": "wave_up", "name": "Sóng chữ", "out_name": "Sóng chìm", "pools": ["sub", "sub_mid"],
+  "keys": [["y", "add", [[0, 0.05], [0.4, -0.012], [0.7, 0.005], [1, 0]]], ["rot", "add", [[0, -4], [0.4, 2], [1, 0]]],
+           ["opacity", "mul", [[0, 0], [0.3, 1]]]]},
+ {"id": "gummy", "name": "Bật kẹo dẻo", "out_name": "Kẹo dẻo co lại", "pools": ["sub", "sub_high", "punch_high"],
+  "keys": [["scale", "mul", [[0, 0.3], [0.4, 1.18], [0.6, 0.93], [0.78, 1.04], [1, 1]]], ["y", "add", [[0, 0.03], [0.4, -0.01], [1, 0]]],
+           ["opacity", "mul", [[0, 0], [0.2, 1]]]]},
+ {"id": "double_bounce", "name": "Nảy kép", "out_name": "Nảy kép xuống", "pools": ["sub_mid", "punch"],
+  "keys": [["y", "add", [[0, 0.09], [0.35, -0.02], [0.55, 0.012], [0.72, -0.01], [0.86, 0.004], [1, 0]]],
+           ["opacity", "mul", [[0, 0], [0.2, 1]]]]},
+ {"id": "brake_left", "name": "Lướt phanh gấp", "out_name": "Lướt đi", "pools": ["punch_high", "punch"],
+  "keys": [["x", "add", [[0, 0.5], [0.55, -0.025], [0.75, 0.008], [1, 0]]], ["rot", "add", [[0, 6], [0.55, -3], [1, 0]]],
+           ["opacity", "mul", [[0, 0], [0.25, 1]]]]},
+ {"id": "typing", "name": "Gõ phím", "out_name": "Xoá phím", "pools": ["sub_soft", "question"],
+  "keys": [["opacity", "mul", [[0, 0], [0.1, 0.9], [0.2, 0.4], [0.3, 1], [0.45, 0.7], [0.55, 1]]],
+           ["x", "add", [[0, -0.01], [0.55, 0]]]]},
+ {"id": "nod", "name": "Nhún nhẹ", "loop": true, "keys": [["y", "add", -0.01], ["scale", "mul", 1.02]]},
+ {"id": "clock", "name": "Lắc đồng hồ", "loop": true, "keys": [["rot", "add", 2.5]]}
+]

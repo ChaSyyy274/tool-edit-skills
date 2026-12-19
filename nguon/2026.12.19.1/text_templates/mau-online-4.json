@@ -1,0 +1,14 @@
+[
+ {"name": "Nhãn tháng tổng kết năm", "cat": "Chữ nhấn", "font": "Arial", "size": 64, "bold": true, "upper": true,
+  "color": "#111111", "bg": "#ffffff", "bg_opacity": 0.95, "bg_shape": "tag",
+  "anim": {"in": "tag_slide", "in_dur": 0.4, "out": "fade", "out_dur": 0.15}},
+ {"name": "Tiêu đề mùa lễ", "cat": "Chữ nhấn", "font": "Georgia", "size": 84, "bold": true,
+  "color": "#fff6e0", "stroke": 6, "stroke_color": "#b3121f", "glow": 14, "glow_color": "#ffd76a",
+  "anim": {"in": "beat_swap", "in_dur": 0.4, "loop": "twinkle", "loop_period": 1.4}},
+ {"name": "Chữ mơ màng", "cat": "Phụ đề", "font": "Georgia", "size": 58, "italic": true,
+  "color": "#ffffff", "glow": 10, "glow_color": "#ffffffaa", "shadow": true, "shadow_color": "#00000066",
+  "anim": {"in": "dream_float", "in_dur": 0.8, "out": "fade", "out_dur": 0.4}},
+ {"name": "Chữ đổi theo nhịp", "cat": "Chữ nhấn", "font": "Arial", "size": 90, "bold": true, "upper": true,
+  "color": "#ffffff", "stroke": 8, "stroke_color": "#000000", "stroke2": 4, "stroke2_color": "#ff3d7f",
+  "anim": {"in": "beat_swap", "in_dur": 0.3, "out": "fade", "out_dur": 0.1}}
+]

@@ -1,0 +1,6 @@
+{"id": "slow_dreamy", "name": "Chậm mơ màng", "desc": "Cảnh dài 2–3 giây, phóng chậm, chuyển mờ dần, tông dịu, phụ đề trắng mảnh hiện chậm.",
+ "values": {"mode": "montage", "shot_len": 2.6, "shot_len_spread": 0.2, "cut_on_beat": true, "zoom_on_strong": false,
+            "flash_on_drop": false, "hit_on_strong": false, "whoosh_every": 0, "transition": "fade", "transition_every": 1,
+            "transition_dur": 0.6, "slow_zoom": 0.05, "grade": "Pastel nhẹ", "caption_color": "#ffffff",
+            "caption_stroke": 0, "caption_size": 56, "caption_y": 0.78, "caption_anim": "dream_float", "caption_upper": false,
+            "highlight_every": 0, "sfx_hook": "wind", "sfx_end": "chime_up", "music_volume": 0.8}}

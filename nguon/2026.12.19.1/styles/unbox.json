@@ -1,0 +1,6 @@
+{"id": "unboxing_asmr", "name": "Đập hộp ASMR", "desc": "Cảnh 1.2–1.8 giây, zoom chậm, tiếng bóc / đặt đồ, phụ đề kem nhỏ.",
+ "values": {"mode": "montage", "shot_len": 1.5, "shot_len_spread": 0.25, "cut_on_beat": true, "zoom_on_strong": false,
+            "flash_on_drop": false, "hit_on_strong": false, "whoosh_every": 0, "transition": "fade", "transition_every": 4,
+            "transition_dur": 0.3, "slow_zoom": 0.06, "caption_bg": "#f4ead8", "caption_color": "#2b2116",
+            "caption_stroke": 0, "caption_size": 58, "caption_y": 0.8, "caption_anim": "fade",
+            "sfx_broll": "thud", "sfx_hook": "cork", "sfx_end": "sparkle", "music_volume": 0.6}}

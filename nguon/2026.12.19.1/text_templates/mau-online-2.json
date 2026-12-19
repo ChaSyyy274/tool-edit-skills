@@ -1,0 +1,14 @@
+[
+ {"name": "Chrome Y2K bạc", "cat": "Chữ nhấn", "font": "Arial", "size": 104, "bold": true, "upper": true,
+  "color": "#eef2f7", "stroke": 6, "stroke_color": "#3b4a63", "glow": true, "glow_color": "#9ec5ff",
+  "anim": {"in": "zoom_punch", "in_dur": 0.35, "loop": "glow", "loop_period": 1.6}},
+ {"name": "Lời bài hát mảnh", "cat": "Phụ đề", "font": "Segoe UI", "size": 60, "bold": false,
+  "color": "#ffffff", "shadow": true, "shadow_color": "#000000",
+  "anim": {"in": "fade", "in_dur": 0.3, "out": "fade", "out_dur": 0.25}},
+ {"name": "Tin nóng hộp đỏ", "cat": "Tiêu đề", "font": "Arial", "size": 78, "bold": true, "upper": true,
+  "color": "#ffffff", "bg": "#e11d2e", "bg_opacity": 1.0, "bg_shape": "bar",
+  "anim": {"in": "whip_left", "in_dur": 0.3, "loop": "blink", "loop_period": 1.2}},
+ {"name": "Nhãn pastel hồng", "cat": "Phụ đề", "font": "Segoe UI", "size": 62, "bold": true,
+  "color": "#5a2340", "bg": "#ffd6e7", "bg_opacity": 0.95, "bg_shape": "tag",
+  "anim": {"in": "jelly", "in_dur": 0.4, "out": "fade", "out_dur": 0.15}}
+]

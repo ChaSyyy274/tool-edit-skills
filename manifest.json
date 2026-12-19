@@ -1,19 +1,19 @@
 {
  "format": 1,
  "latest": {
-  "version": "2026.12.14.3",
+  "version": "2026.12.19.1",
   "min_app": "0.25.2",
-  "file": "skills-2026.12.14.3.zip",
-  "size": 9102,
-  "sha256": "eb2fd4a381fdb35c99bf07d111694b22c776c23feea1284a35ebbab135858307",
-  "notes": "Gói skills tháng 12 (gộp cả gói trước) + hiệu ứng phụ đề mới: Sóng chữ, Bật kẹo dẻo, Nảy kép, Lướt phanh gấp, Gõ phím; lặp Nhún nhẹ, Lắc đồng hồ; 3 mẫu phụ đề (Viền dày TikTok, Hộp đen bo tròn, Vàng nhấn từ khoá). Cần app 0.25.2.",
+  "file": "skills-2026.12.19.1.zip",
+  "size": 13737,
+  "sha256": "6ebe76e9edb1107e890a6a2f01b699ae0cb06b0df99cea4f7502e5c34481d93b",
+  "notes": "Gói skills tuần 3 tháng 12 (gộp cả gói trước) + mới: hiệu ứng Viền sáng phim (halation), Mơ màng chậm (bloom), Ấm áp mùa lễ; chuyển động chữ Lật thẻ; hiệu ứng chữ Đổi chữ theo nhịp, Nhãn trượt vào, Trôi mơ màng, lặp Lấp lánh; 4 mẫu chữ (Nhãn tháng tổng kết năm, Tiêu đề mùa lễ, Chữ mơ màng, Chữ đổi theo nhịp); 2 phong cách Chậm mơ màng, Tổng kết năm. Cần app 0.25.2.",
   "counts": {
-   "effect": 7,
-   "motion": 4,
+   "effect": 10,
+   "motion": 5,
    "recipes": 0,
-   "text_templates": 11,
-   "styles": 2,
-   "anims": 7,
+   "text_templates": 15,
+   "styles": 4,
+   "anims": 11,
    "sfx": 0
   }
  },

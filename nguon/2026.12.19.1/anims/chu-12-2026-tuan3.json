@@ -1,0 +1,10 @@
+[
+ {"id": "beat_swap", "name": "Đổi chữ theo nhịp", "out_name": "Bật đi theo nhịp", "pools": ["punch", "punch_high", "sub_high"],
+  "keys": [["y", "add", [[0, -0.06], [0.45, 0.008], [0.7, -0.003], [1, 0]]], ["scale", "mul", [[0, 1.25], [0.45, 0.97], [1, 1]]],
+           ["opacity", "mul", [[0, 0], [0.15, 1]]]]},
+ {"id": "tag_slide", "name": "Nhãn trượt vào", "out_name": "Nhãn trượt ra", "pools": ["sub_soft", "sub_mid"],
+  "keys": [["x", "add", [[0, -0.35], [0.6, 0.012], [0.8, -0.004], [1, 0]]], ["opacity", "mul", [[0, 0], [0.3, 1]]]]},
+ {"id": "dream_float", "name": "Trôi mơ màng", "out_name": "Tan mơ màng", "pools": ["sub_soft"],
+  "keys": [["y", "add", [[0, 0.02], [1, 0]]], ["scale", "mul", [[0, 1.06], [1, 1]]], ["opacity", "mul", [[0, 0], [0.7, 1]]]]},
+ {"id": "twinkle", "name": "Lấp lánh", "loop": true, "keys": [["opacity", "mul", 0.25], ["scale", "mul", 0.02]]}
+]
