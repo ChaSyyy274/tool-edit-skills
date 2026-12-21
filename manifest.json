@@ -18,10 +18,10 @@
   }
  },
  "app": {
-  "version": "0.25.2",
-  "file": "app-0.25.2.zip",
-  "size": 1687488,
-  "sha256": "3cafff18cfbed9c39e65a266b9f4c24e7c764c65ef784cc681c129ec1f9dd966",
-  "notes": "Phụ đề: thêm 14 kiểu hiện chữ + 3 kiểu lặp, chọn theo ngữ cảnh đa dạng hơn; gói skills có thể thêm hiệu ứng chữ mới. Màu: tự chỉnh màu từng cảnh khi dựng tự động (sáng, tương phản, cân bằng trắng, đồng bộ các cảnh), tắt được ở bước 3."
+  "version": "0.29.0",
+  "file": "app-0.29.0.zip",
+  "size": 2399777,
+  "sha256": "f6bb73354eb8db055629f1a2fb384a013764af5f037c226c1745561b54ab0932",
+  "notes": "Giọng AI SayDiVoice (cần khoá API của bạn; thiếu khoá thì tự đọc bằng giọng Edge), motion graphics (32 mẫu, track Motion, tạo video motion graphic từ chữ), khớp câu kịch bản tốt hơn (sai dấu, tách câu qua nhiều đoạn quay), Kiểu dựng theo PROMPT TỔNG (dự án 1/1C/2/3, nhiều phiên bản)."
  }
 }
