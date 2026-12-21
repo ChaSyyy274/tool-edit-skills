@@ -18,10 +18,10 @@
   }
  },
  "app": {
-  "version": "0.26.0",
-  "file": "app-0.26.0.zip",
-  "size": 1694631,
-  "sha256": "544f83c2ecf3d3826e29b0705e4c9d7a2e83f93bba71583a25fa850a6a48f746",
-  "notes": "Giọng AI SayDiVoice: chọn mọi giọng Việt trong tài khoản SayDiVoice (hoặc gõ mã giọng), nút Nghe thử, ô dán khoá ở bước 2 Dựng tự động và menu Tệp. Cần khoá API gói Creator; chưa có khoá thì tự đọc bằng giọng Edge miễn phí."
+  "version": "0.29.0",
+  "file": "app-0.29.0.zip",
+  "size": 2399777,
+  "sha256": "f6bb73354eb8db055629f1a2fb384a013764af5f037c226c1745561b54ab0932",
+  "notes": "Giọng AI SayDiVoice (cần khoá API của bạn; thiếu khoá thì tự đọc bằng giọng Edge), motion graphics (32 mẫu, track Motion, tạo video motion graphic từ chữ), khớp câu kịch bản tốt hơn (sai dấu, tách câu qua nhiều đoạn quay), Kiểu dựng theo PROMPT TỔNG (dự án 1/1C/2/3, nhiều phiên bản)."
  }
 }
