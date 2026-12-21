@@ -1,0 +1,14 @@
+[
+ {"name": "Giá sốc vàng đỏ", "cat": "Chữ nhấn", "font": "Arial", "size": 108, "bold": true, "upper": true,
+  "color": "#ffe600", "stroke": 9, "stroke_color": "#c00000", "shadow": true, "shadow_color": "#000000",
+  "anim": {"in": "stamp", "in_dur": 0.35, "loop": "pulse", "loop_period": 0.8}},
+ {"name": "Phụ đề kem tối giản", "cat": "Phụ đề", "font": "Segoe UI", "size": 64, "bold": true,
+  "color": "#2b2116", "bg": "#f4ead8", "bg_opacity": 0.92, "bg_shape": "pill",
+  "anim": {"in": "fade", "in_dur": 0.2, "out": "fade", "out_dur": 0.15}},
+ {"name": "Xanh lá viền đen dày", "cat": "Phụ đề", "font": "Arial", "size": 86, "bold": true, "upper": true,
+  "color": "#3ef07a", "stroke": 10, "stroke_color": "#000000",
+  "anim": {"in": "pop", "in_dur": 0.25}},
+ {"name": "Tím neon phát sáng", "cat": "Chữ nhấn", "font": "Verdana", "size": 96, "bold": true,
+  "color": "#f0d9ff", "stroke": 3, "stroke_color": "#7c3aed", "glow": true, "glow_color": "#a855f7",
+  "anim": {"in": "zoom_out", "in_dur": 0.4, "loop": "breath", "loop_period": 1.4}}
+]
