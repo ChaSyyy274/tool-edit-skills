@@ -1,0 +1,7 @@
+{"id": "year_recap", "name": "Tổng kết năm (mỗi tháng 1 cảnh)", "desc": "Mỗi cảnh 1.2–1.8 giây cắt theo nhịp, nhãn chữ trắng dạng thẻ, tông ấm, tiếng chụp ảnh khi đổi cảnh.",
+ "values": {"mode": "montage", "shot_len": 1.5, "shot_len_spread": 0.15, "cut_on_beat": true, "zoom_on_strong": false,
+            "flash_on_drop": false, "hit_on_strong": false, "whoosh_every": 3, "sfx_cut": "shutter", "transition": "white",
+            "transition_every": 4, "transition_dur": 0.12, "slow_zoom": 0.04, "grade": "Hổ phách ấm",
+            "caption_bg": "#ffffff", "caption_color": "#111111", "caption_stroke": 0, "caption_size": 60,
+            "caption_y": 0.15, "caption_anim": "tag_slide", "caption_upper": true, "highlight_every": 0,
+            "sfx_hook": "chime_up", "sfx_end": "tada", "music_volume": 0.9}}

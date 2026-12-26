@@ -1,0 +1,6 @@
+{"id": "phone_cinematic", "name": "Điện ảnh bằng điện thoại", "desc": "Cảnh 2–2.5 giây, máy đi chậm, một tông màu xuyên suốt, chữ nhỏ và ít, gần như cắt thẳng.",
+ "values": {"mode": "montage", "shot_len": 2.3, "shot_len_spread": 0.25, "cut_on_beat": true, "zoom_on_strong": false,
+            "flash_on_drop": false, "hit_on_strong": false, "whoosh_every": 0, "transition": "fade", "transition_every": 5,
+            "transition_dur": 0.4, "slow_zoom": 0.06, "grade": "Điện ảnh", "caption_color": "#f5f1e6",
+            "caption_stroke": 0, "caption_size": 54, "caption_y": 0.8, "caption_anim": "soft_rise", "caption_upper": false,
+            "highlight_every": 0, "sfx_hook": "riser", "sfx_end": "", "music_volume": 0.85}}

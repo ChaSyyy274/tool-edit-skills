@@ -1,0 +1,7 @@
+{"id": "new_year_countdown", "name": "Đón năm mới (đếm ngược)", "desc": "Cảnh rất ngắn theo beat, chớp trắng ở drop, chữ vàng giữa màn hình, tiếng dâng rồi bùng ở cuối.",
+ "values": {"mode": "montage", "shot_len": 0.6, "shot_len_spread": 0.4, "cut_on_beat": true, "zoom_on_strong": true,
+            "flash_on_drop": true, "hit_on_strong": true, "whoosh_every": 4, "sfx_cut": "swoosh", "sfx_strong": "hit",
+            "transition": "white", "transition_every": 4, "transition_dur": 0.15, "grade": "Ấm áp",
+            "caption_color": "#ffe08a", "caption_stroke_color": "#4a2c00", "caption_stroke": 6, "caption_size": 88,
+            "caption_y": 0.5, "caption_anim": "firework_pop", "highlight_every": 0,
+            "sfx_hook": "riser", "sfx_end": "sparkle", "music_volume": 0.95}}

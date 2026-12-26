@@ -1,19 +1,19 @@
 {
  "format": 1,
  "latest": {
-  "version": "2026.12.19.1",
+  "version": "2026.12.26.1",
   "min_app": "0.25.2",
-  "file": "skills-2026.12.19.1.zip",
-  "size": 13737,
-  "sha256": "6ebe76e9edb1107e890a6a2f01b699ae0cb06b0df99cea4f7502e5c34481d93b",
-  "notes": "Gói skills tuần 3 tháng 12 (gộp cả gói trước) + mới: hiệu ứng Viền sáng phim (halation), Mơ màng chậm (bloom), Ấm áp mùa lễ; chuyển động chữ Lật thẻ; hiệu ứng chữ Đổi chữ theo nhịp, Nhãn trượt vào, Trôi mơ màng, lặp Lấp lánh; 4 mẫu chữ (Nhãn tháng tổng kết năm, Tiêu đề mùa lễ, Chữ mơ màng, Chữ đổi theo nhịp); 2 phong cách Chậm mơ màng, Tổng kết năm. Cần app 0.25.2.",
+  "file": "skills-2026.12.26.1.zip",
+  "size": 19699,
+  "sha256": "5ce2c098e77b0e5d097f90994bc01db457468102b4074d6933e0b7791544d5fe",
+  "notes": "Gói skills tuần 4 tháng 12 (gộp cả gói trước) + mới: 5 hiệu ứng Chớp zoom theo nhịp, Loé sáng lộ diện, Điện ảnh quay điện thoại, Cầm tay tự nhiên, Lạnh sang ấm; chuyển động chữ Đếm ngược từng giây; hiệu ứng chữ Bung pháo hoa, Nhảy theo cụm, lặp Tiệc tùng; 5 mẫu chữ (Chào năm mới vàng, Tạm biệt năm cũ, Nhãn so sánh trên đầu, Nhãn phần 1, phần 2, Phụ đề nhảy cụm); 2 phong cách Đón năm mới (đếm ngược), Điện ảnh bằng điện thoại; sửa hoạt ảnh lặp Lấp lánh (chữ bị co nhỏ). Cần app 0.25.2.",
   "counts": {
-   "effect": 10,
-   "motion": 5,
+   "effect": 15,
+   "motion": 6,
    "recipes": 0,
-   "text_templates": 15,
-   "styles": 4,
-   "anims": 11,
+   "text_templates": 20,
+   "styles": 6,
+   "anims": 14,
    "sfx": 0
   }
  },

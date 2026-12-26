@@ -1,0 +1,16 @@
+[
+ {"name": "Chào năm mới vàng", "cat": "Chữ nhấn", "font": "Georgia", "size": 104, "bold": true,
+  "color": "#fff3b0", "gradient": "#e0a100", "stroke": 5, "stroke_color": "#4a2c00", "glow": 16, "glow_color": "#ffcf4d",
+  "anim": {"in": "firework_pop", "in_dur": 0.7, "loop": "twinkle", "loop_period": 1.6}},
+ {"name": "Tạm biệt năm cũ", "cat": "Chữ nhấn", "font": "Georgia", "size": 78, "italic": true,
+  "color": "#f3f0ea", "letter_spacing": 4, "shadow": true, "shadow_color": "#000000", "shadow_dist": 1.4,
+  "anim": {"in": "dream_float", "in_dur": 0.9, "out": "dream_float", "out_dur": 0.6}},
+ {"name": "Nhãn so sánh trên đầu", "cat": "Chữ nhấn", "font": "Arial", "size": 82, "bold": true, "upper": true,
+  "color": "#ffffff", "letter_spacing": 6, "stroke": 4, "stroke_color": "#111111", "shadow": true, "shadow_color": "#000000",
+  "anim": {"in": "beat_swap", "in_dur": 0.25}},
+ {"name": "Nhãn phần 1, phần 2", "cat": "Cơ bản", "font": "Arial", "size": 60, "bold": true,
+  "color": "#14321f", "bg": "#d9f26b", "bg_opacity": 1.0, "bg_shape": "pill",
+  "anim": {"in": "tag_slide", "in_dur": 0.4, "out": "fade", "out_dur": 0.2}},
+ {"name": "Phụ đề nhảy cụm", "cat": "Phụ đề", "font": "Arial", "size": 84, "bold": true, "upper": true,
+  "color": "#ffffff", "stroke": 9, "stroke_color": "#000000", "anim": {"in": "phrase_hop", "in_dur": 0.25}}
+]

@@ -1,0 +1,7 @@
+{"id": "photo_dump", "name": "Photo dump (máy ảnh số)", "desc": "Cảnh rất ngắn 0.5–0.8 giây theo nhịp, tông digicam, tiếng chụp ảnh, phụ đề trắng mảnh.",
+ "values": {"mode": "montage", "shot_len": 0.65, "shot_len_spread": 0.3, "cut_on_beat": true, "zoom_on_strong": false,
+            "flash_on_drop": true, "hit_on_strong": false, "whoosh_every": 0, "sfx_cut": "shutter",
+            "transition": "white", "transition_every": 6, "transition_dur": 0.15, "slow_zoom": 0.0,
+            "grade": "Phim cũ", "caption_color": "#ffffff", "caption_stroke": 0, "caption_size": 60,
+            "caption_y": 0.82, "caption_anim": "fade", "caption_upper": false, "highlight_every": 0,
+            "sfx_hook": "shutter", "sfx_end": "sparkle", "music_volume": 0.85}}

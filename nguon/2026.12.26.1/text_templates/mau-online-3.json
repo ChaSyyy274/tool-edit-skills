@@ -1,0 +1,11 @@
+[
+ {"name": "Phụ đề viền dày TikTok", "cat": "Phụ đề", "font": "Arial", "size": 70, "bold": true,
+  "color": "#ffffff", "stroke": 9, "stroke_color": "#000000", "shadow": true, "shadow_color": "#000000",
+  "anim": {"in": "gummy", "in_dur": 0.28, "out": "fade", "out_dur": 0.12}},
+ {"name": "Phụ đề hộp đen bo tròn", "cat": "Phụ đề", "font": "Segoe UI", "size": 60, "bold": true,
+  "color": "#ffffff", "bg": "#000000", "bg_opacity": 0.72, "bg_shape": "pill",
+  "anim": {"in": "wave_up", "in_dur": 0.3, "out": "fade", "out_dur": 0.15}},
+ {"name": "Phụ đề vàng nhấn", "cat": "Phụ đề", "font": "Arial", "size": 68, "bold": true, "upper": true,
+  "color": "#ffe14d", "stroke": 7, "stroke_color": "#111111",
+  "anim": {"in": "double_bounce", "in_dur": 0.35, "loop": "nod", "loop_period": 0.9}}
+]
